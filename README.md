@@ -5,6 +5,15 @@
 -   Michal Ben Zimra
 -   Yael Kukis
 
+## Project Showcase
+
+- [Watch the Hardware Demo](https://www.youtube.com/shorts/vjfywm8kVrY)
+- [View the Project Portfolio (PDF)](docs/EscapeRoom_Portfolio.pdf)
+- [Technical Report - Earlier Firmware (English)](docs/EscapeRoom_Project_Report.pdf)
+- [Technical Report - Earlier Firmware (Hebrew)](docs/EscapeRoom_Project_Report_HE.pdf)
+
+> The recorded demo and technical reports document an earlier firmware version. The latest enhancements require additional compilation and hardware verification.
+ 
 ## Project Overview
 
 An Arduino-based escape room consisting of four interactive challenges. Each completed challenge reveals one digit of a four-digit code. Entering the correct final code activates a servo motor that represents the door lock.
